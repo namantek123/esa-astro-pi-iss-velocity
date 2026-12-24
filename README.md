@@ -6,9 +6,26 @@ Flight-ready Python submission for the **ESA / Raspberry Pi Astro Pi Mission Spa
 
 ```text
 .
-├── main.py      # Flight submission script (ORB/EXIF/GSD pipeline + commented alternative method)
+├── main.py              # Flight submission script (ORB/EXIF/GSD pipeline + commented alternative method)
+├── sample_images/       # Representative Earth-observation frames captured aboard the ISS (2026-04-25)
+│   ├── image_006.jpg
+│   ├── image_048.jpg
+│   ├── image_096.jpg
+│   └── image_098.jpg
 └── README.md
 ```
+
+## Sample Flight Imagery
+
+Frames captured at 30-second retention intervals (`nr_loops2save_image = 6`) across the ~8-minute orbital pass on **2026-04-25** (with `image_096.jpg` and `image_098.jpg` separated by 10 seconds for testing ORB feature matching):
+
+| Start (`image_006.jpg`, 14:45:31) | Midpoint (`image_048.jpg`, 14:49:01) |
+|---|---|
+| ![ISS frame image_006](sample_images/image_006.jpg) | ![ISS frame image_048](sample_images/image_048.jpg) |
+
+| End (`image_096.jpg`, 14:53:00) | Pair +10 s (`image_098.jpg`, 14:53:10) |
+|---|---|
+| ![ISS frame image_096](sample_images/image_096.jpg) | ![ISS frame image_098](sample_images/image_098.jpg) |
 
 ## Methodology
 
